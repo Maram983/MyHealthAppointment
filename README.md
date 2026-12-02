@@ -22,10 +22,8 @@ A native Android appointment-booking application for browsing departments, choos
 
 Screenshots:
 
-<img width="136" height="303" alt="Screenshot 2026-12-02 171637" src="https://github.com/user-attachments/assets/243235d1-d970-49cd-a1da-f46cd671c4bd" />
+<img width="248" height="182" alt="Screenshot 2026-12-02 172031" src="https://github.com/user-attachments/assets/33cb00de-8824-472c-9e35-35aae0a85261" />
 
-<img width="594" height="1280" alt="WhatsApp Image 2026-12-02 at 3 46 36 PM" src="https://github.com/user-attachments/assets/e53d08be-b468-4788-908f-af0d914a8e55" />
+<img width="216" height="238" alt="Screenshot 2026-12-02 172048" src="https://github.com/user-attachments/assets/8413666c-7165-48fd-9f92-9cca82b6f244" />
 
-<img width="608" height="1280" alt="WhatsApp Image 2026-12-02 at 3 46 42 PM (2)" src="https://github.com/user-attachments/assets/be6c3f34-66a0-41e0-82c1-78d89815a712" />
-
-<img width="614" height="1280" alt="WhatsApp Image 2026-12-02 at 3 46 41 PM" src="https://github.com/user-attachments/assets/cdaf7733-f331-4e10-85c3-bc363ff060e4" />
+<img width="243" height="182" alt="Screenshot 2026-12-02 172037" src="https://github.com/user-attachments/assets/e55efe41-42c3-45e0-a9e7-aa3a15461970" />
