@@ -20,7 +20,7 @@ A native Android appointment-booking application for browsing departments, choos
 - Gson
 - AndroidX, Material Components, View Binding
 
-Screenshots:
+## Screenshots:
 
 <img width="248" height="182" alt="Screenshot 2026-12-02 172031" src="https://github.com/user-attachments/assets/33cb00de-8824-472c-9e35-35aae0a85261" />
 
